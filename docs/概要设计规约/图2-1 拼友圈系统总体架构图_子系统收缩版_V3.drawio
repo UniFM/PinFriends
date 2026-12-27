@@ -1,0 +1,116 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.1.1 Chrome/132.0.6834.210 Electron/34.3.3 Safari/537.36" version="26.1.1">
+  <diagram id="pf-1878" name="2.1 系统总体架构 · 收缩版">
+    <mxGraphModel dx="2320" dy="1771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1878" pageHeight="1550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="border" value="" style="rounded=1;arcSize=12;html=0;whiteSpace=wrap;fillColor=#F5F5F5;strokeColor=#384EFF;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#163752;fontStyle=0;align=center;verticalAlign=middle;rounded=0;strokeWidth=5;" parent="1" vertex="1">
+          <mxGeometry x="14" y="14" width="1848" height="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="拼友圈系统" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=29;strokeColor=none;fillColor=none;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="42" y="43" width="460" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="hostlabel" value="Linux 服务器    ·    Docker Compose" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=25;strokeColor=none;fillColor=none;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="560" y="42" width="1240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;strokeColor=#FFEA00;strokeWidth=6;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="560" y="119" width="1240" height="901" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="拼友圈 · Spring Boot 应用" style="rounded=1;arcSize=12;html=0;whiteSpace=wrap;fillColor=#B5FFA6;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=28;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;shape=ellipse;" parent="1" vertex="1">
+          <mxGeometry x="790" y="145" width="780" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="rep" value="实例均包含以下六个子系统" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=23;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="740" y="220" width="880" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="mod0" value="用户与个人空间子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="918" y="291" width="524" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mod1" value="拼组事项子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="918" y="390" width="524" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mod2" value="协作管理子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="918" y="489" width="524" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mod3" value="沟通与通知子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="918" y="588" width="524" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mod4" value="平台管理与审核子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="918" y="687" width="524" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mod5" value="信誉管理子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="918" y="786" width="524" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="public" value="公共处理     ·     身份校验     ｜     权限校验     ｜     日志记录" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#D9F4FF;fontSize=24;" parent="1" vertex="1">
+          <mxGeometry x="708.8" y="901" width="942.4" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="微信小程序前端&#xa;&#xa;校园用户入口&#xa;管理员入口" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=21;" parent="1" vertex="1">
+          <mxGeometry x="45" y="474.5" width="202" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="nginx" value="Nginx&#xa;&#xa;反向代理&#xa;负载均衡" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;" parent="1" vertex="1">
+          <mxGeometry x="320" y="474.5" width="176" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="request" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;" parent="1" source="client" target="nginx" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="route" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;" parent="1" source="nginx" target="app" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="proto" value="HTTPS / WSS" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="38" y="405.5" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data0" value="PostgreSQL&#xa;&#xa;业务数据与事务" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=21;" parent="1" vertex="1">
+          <mxGeometry x="578" y="1114" width="274" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="db0" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.125;exitY=1;" parent="1" source="app" target="data0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data1" value="Redis&#xa;&#xa;共享会话与实时提醒" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=21;" parent="1" vertex="1">
+          <mxGeometry x="888" y="1114" width="274" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="db1" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.375;exitY=1;" parent="1" source="app" target="data1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data2" value="RabbitMQ&#xa;&#xa;异步任务与重试" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=21;" parent="1" vertex="1">
+          <mxGeometry x="1198" y="1114" width="274" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="db2" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.625;exitY=1;" parent="1" source="app" target="data2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data3" value="对象存储服务&#xa;&#xa;头像、拼组图片及附件" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=21;" parent="1" vertex="1">
+          <mxGeometry x="1508" y="1114" width="274" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="db3" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.875;exitY=1;" parent="1" source="app" target="data3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wechat" value="微信平台&#xa;&#xa;微信登录与订阅消息" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;" parent="1" vertex="1">
+          <mxGeometry x="55" y="1370" width="405" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="登录与授权" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.5;exitY=1;entryX=0.22469;entryY=0;" parent="1" source="client" target="wechat" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="code" value="凭证校验与订阅提醒" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0;exitY=0.8057713651498335;entryX=0.7654321;entryY=0;" parent="1" source="app" target="wechat" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="845" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext0" value="高德地图 API&#xa;&#xa;地点检索与选点" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;" parent="1" vertex="1">
+          <mxGeometry x="666" y="1370" width="408" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="out0" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.25;exitY=1;entryX=0.5;entryY=0;" parent="1" source="app" target="ext0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1" value="腾讯云内容安全服务&#xa;&#xa;文本与图片检测" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;" parent="1" vertex="1">
+          <mxGeometry x="1286" y="1370" width="408" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="out1" value="" style="edgeStyle=none;html=0;strokeWidth=2.5;endArrow=open;endSize=11;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#F5F5F5;exitX=0.75;exitY=1;entryX=0.5;entryY=0;" parent="1" source="app" target="ext1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="outside" value="外部业务服务" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=23;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1040" y="1297" width="280" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

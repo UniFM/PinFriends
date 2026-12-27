@@ -1,0 +1,280 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.1.1 Chrome/132.0.6834.210 Electron/34.3.3 Safari/537.36" version="26.1.1">
+  <diagram id="pf-2100" name="2.2 软件体系结构设计 V6">
+    <mxGraphModel dx="1553" dy="1193" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="1660" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="border" value="" style="rounded=1;arcSize=12;html=0;whiteSpace=wrap;fillColor=#F5F5F5;strokeColor=#384EFF;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#163752;fontStyle=0;align=center;verticalAlign=middle;rounded=0;strokeWidth=5;" parent="1" vertex="1">
+          <mxGeometry x="15" y="15" width="2070" height="1630" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="拼友圈 · Spring Boot 模块化单体" style="rounded=1;arcSize=12;html=0;whiteSpace=wrap;fillColor=#B5FFA6;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=28;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;shape=ellipse;" parent="1" vertex="1">
+          <mxGeometry x="660" y="35" width="780" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sub0" value="" style="ellipse;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=25;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="82" y="148" width="576" height="576" as="geometry" />
+        </mxCell>
+        <mxCell id="name0" value="用户与个人空间子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="197.5" y="189" width="345" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="UserController" value="User&#xa;Controller" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#A8EDFF;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=24;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="297" y="561" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="User" value="User" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=26;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="155" y="331" width="184" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="WechatAuthentication" value="Wechat&#xa;Authentication" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=23;" parent="1" vertex="1">
+          <mxGeometry x="401" y="331" width="184" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="sub1" value="" style="ellipse;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=25;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="82" y="896" width="576" height="576" as="geometry" />
+        </mxCell>
+        <mxCell id="name1" value="拼组事项子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="197.5" y="1361" width="345" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GroupController" value="Group&#xa;Controller" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#A8EDFF;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=24;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="297" y="913" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="RideGroup" value="RideGroup" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=20;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="153" y="1216" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ShoppingGroup" value="Shopping&#xa;Group" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=20;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="457" y="1216" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomGroup" value="CustomGroup" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=18;" parent="1" vertex="1">
+          <mxGeometry x="305" y="1216" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Group" value="Group" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=21;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="243" y="1072" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductItem" value="ProductItem" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="455" y="1064" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="sub2" value="" style="ellipse;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=25;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1442" y="896" width="576" height="576" as="geometry" />
+        </mxCell>
+        <mxCell id="name2" value="协作管理子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1557.5" y="1361" width="345" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="CollaborationController" value="Collaboration&#xa;Controller" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#A8EDFF;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=19;" parent="1" vertex="1">
+          <mxGeometry x="1657" y="913" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="OrganizerTransfer" value="Organizer&#xa;Transfer" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=21;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1495" y="1073" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Participation" value="Participation" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=19;" parent="1" vertex="1">
+          <mxGeometry x="1664" y="1080" width="132" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="ClaimItem" value="ClaimItem" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=20;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1581" y="1229" width="124" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="ChangeRequest" value="Change&#xa;Request" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=21;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1835" y="1073" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ChangeReply" value="ChangeReply" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=18;" parent="1" vertex="1">
+          <mxGeometry x="1755" y="1229" width="124" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="sub3" value="" style="ellipse;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=25;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="762" y="896" width="576" height="576" as="geometry" />
+        </mxCell>
+        <mxCell id="name3" value="信誉管理子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="877.5" y="1361" width="345" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="CreditController" value="Credit&#xa;Controller" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#A8EDFF;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=24;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="977" y="913" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="CreditRecord" value="CreditRecord" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=23;" parent="1" vertex="1">
+          <mxGeometry x="835" y="1105" width="184" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="EligibilityRecord" value="Eligibility&#xa;Record" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=26;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1081" y="1105" width="184" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="sub4" value="" style="ellipse;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=25;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="762" y="148" width="576" height="576" as="geometry" />
+        </mxCell>
+        <mxCell id="name4" value="平台管理与审核子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="877.5" y="189" width="345" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ReviewController" value="Review&#xa;Controller" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#A8EDFF;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=24;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="977" y="561" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="Review" value="Review" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=20;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="788" y="427" width="116" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="Report" value="Report" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=20;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="924" y="427" width="116" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="Appeal" value="Appeal" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=20;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="427" width="116" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="Decision" value="Decision" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=22;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="984" y="272" width="132" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="AdminOperationLog" value="Admin&#xa;OperationLog" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1196" y="427" width="116" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="sub5" value="" style="ellipse;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=25;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1442" y="148" width="576" height="576" as="geometry" />
+        </mxCell>
+        <mxCell id="name5" value="沟通与通知子系统" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#F9D9FA;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=27;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1557.5" y="189" width="345" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ChatController" value="Chat&#xa;Controller" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#A8EDFF;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=24;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1657" y="561" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="Announcement" value="Announcement" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=17;" parent="1" vertex="1">
+          <mxGeometry x="1483" y="411" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Conversation" value="Conversation" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;fontSize=19;" parent="1" vertex="1">
+          <mxGeometry x="1837" y="411" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Notification" value="Notification" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=21;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1580" y="267" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Message" value="Message" style="ellipse;html=0;whiteSpace=nowrap;fillColor=#FCF3A5;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=22;fontColor=#000000;spacing=0;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1740" y="267" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="User-UserController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="User" target="UserController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WechatAuthentication-UserController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="WechatAuthentication" target="UserController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RideGroup-Group" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=block;endFill=0;endSize=11;strokeWidth=2;" parent="1" source="RideGroup" target="Group" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ShoppingGroup-Group" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=block;endFill=0;endSize=11;strokeWidth=2;" parent="1" source="ShoppingGroup" target="Group" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomGroup-Group" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=block;endFill=0;endSize=11;strokeWidth=2;" parent="1" source="CustomGroup" target="Group" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ShoppingGroup-ProductItem" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="ShoppingGroup" target="ProductItem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Group-GroupController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Group" target="GroupController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OrganizerTransfer-Participation" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="OrganizerTransfer" target="Participation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Participation-ClaimItem" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Participation" target="ClaimItem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Participation-ChangeRequest" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Participation" target="ChangeRequest" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ChangeRequest-ChangeReply" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="ChangeRequest" target="ChangeReply" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ChangeRequest-CollaborationController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="ChangeRequest" target="CollaborationController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Participation-CollaborationController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Participation" target="CollaborationController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CreditRecord-EligibilityRecord" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="CreditRecord" target="EligibilityRecord" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CreditRecord-CreditController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="CreditRecord" target="CreditController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EligibilityRecord-CreditController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="EligibilityRecord" target="CreditController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Review-Decision" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Review" target="Decision" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Report-Decision" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Report" target="Decision" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Appeal-Decision" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Appeal" target="Decision" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Decision-AdminOperationLog" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Decision" target="AdminOperationLog" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Decision-ReviewController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Decision" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AdminOperationLog-ReviewController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="AdminOperationLog" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Announcement-Notification" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Announcement" target="Notification" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Conversation-Message" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Conversation" target="Message" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Notification-ChatController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Notification" target="ChatController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Message-ChatController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Message" target="ChatController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UserController-ReviewController" value="个人资料送审" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="UserController" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GroupController-ReviewController" value="拼组内容送审" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="GroupController" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GroupController-CreditController" value="发起与参与资格校验" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="GroupController" target="CreditController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CollaborationController-GroupController" value="拼组信息、组织者及事项状态更新" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="CollaborationController" target="GroupController" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1485" y="1052" />
+              <mxPoint x="1390" y="1052" />
+              <mxPoint x="1390" y="1532" />
+              <mxPoint x="710" y="1532" />
+              <mxPoint x="710" y="1052" />
+              <mxPoint x="615" y="1052" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CollaborationController-ChatController" value="协作通知" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="CollaborationController" target="ChatController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CollaborationController-CreditController" value="履约与违约计分" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="CollaborationController" target="CreditController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ChatController-ReviewController" value="公告与消息送审" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="ChatController" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ReviewController-CreditController" value="处罚与改判" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#111111;strokeWidth=2.5;endArrow=open;endSize=12;fontFamily=Microsoft YaHei;fontSize=20;labelBackgroundColor=#FFFFFF;fontColor=#111111;labelBackgroundColor=#F5F5F5;strokeWidth=3;" parent="1" source="ReviewController" target="CreditController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OrganizerTransfer-CollaborationController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="OrganizerTransfer" target="CollaborationController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ChangeReply-Participation" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="ChangeReply" target="Participation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Announcement-ChatController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Announcement" target="ChatController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Conversation-ChatController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Conversation" target="ChatController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Review-ReviewController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Review" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Report-ReviewController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Report" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Appeal-ReviewController" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;" parent="1" source="Appeal" target="ReviewController" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Pykduj9F4ElLdaVkBZMJ-1" style="edgeStyle=none;noEdgeStyle=1;strokeColor=#111111;endArrow=none;strokeWidth=2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="Message" target="Notification" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1864" y="537" as="sourcePoint" />
+            <mxPoint x="1795" y="596" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="蓝色圆形表示子系统统一入口，黄色圆形表示业务类。跨子系统箭头表示业务调用方向。" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#111111;strokeWidth=2;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;fontSize=22;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="100" y="1563" width="1900" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

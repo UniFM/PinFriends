@@ -1,0 +1,14 @@
+{
+  "appid": "touristappid",
+  "projectname": "PinFriends",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "setting": {
+    "useCompilerPlugins": [
+      "typescript"
+    ],
+    "es6": true,
+    "urlCheck": false,
+    "minified": true
+  }
+}

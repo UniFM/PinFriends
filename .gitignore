@@ -1,0 +1,14 @@
+**/target/
+node_modules/
+miniprogram_npm/
+project.private.config.json
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.DS_Store
+*.log
+*.class
+.vscode/
+*.tsbuildinfo

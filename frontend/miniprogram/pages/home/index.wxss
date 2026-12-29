@@ -1,0 +1,8 @@
+.home { padding: 110rpx 44rpx; }
+.label { font-size: 23rpx; letter-spacing: 3rpx; color: #426559; }
+.title { font-size: 84rpx; font-weight: 700; margin: 26rpx 0 12rpx; }
+.subtitle, .status { color: #587066; font-size: 28rpx; }
+.card { margin-top: 80rpx; background: white; padding: 42rpx; border-radius: 32rpx; }
+.heading { font-weight: 600; font-size: 34rpx; }
+.status { margin: 18rpx 0 44rpx; }
+.card button { color: white; background: #12664e; border-radius: 18rpx; width: 100%; }
